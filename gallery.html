@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#F5E6D3" />
+<title>Gallery | Erina Bakery</title>
+<meta name="description" content="A look inside Erina Bakery: bread, pastries, and our daily Instagram." />
+<link rel="icon" href="assets/images/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="gallery">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Erina Bakery home">
+      <img src="assets/images/logo.jpg" alt="Erina Bakery logo" />
+      <span>Erina Bakery <span class="est">est. 2021</span></span>
+    </a>
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-controls="primary-nav"
+      aria-expanded="false"
+      aria-label="Open menu"
+    >
+      <span class="nav-toggle-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="index.html">Information</a>
+      <a href="catering.html">Catering</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <object class="sprig left"  data="assets/wheat.svg" type="image/svg+xml" aria-hidden="true"></object>
+    <object class="sprig right" data="assets/wheat.svg" type="image/svg+xml" aria-hidden="true"></object>
+    <div class="wrap">
+      <span class="eyebrow fade-up">From the Oven</span>
+      <h1 class="fade-up d1">See what we <span class="italic-display">make.</span></h1>
+      <p class="tagline fade-up d2">A look through the bakery: bread, pastries, and the people shaping the dough.</p>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true">✦ &nbsp;·&nbsp; ✦ &nbsp;·&nbsp; ✦</div>
+
+  <!-- MASONRY (rendered by js/gallery.js from assets/gallery.json) -->
+  <section class="masonry-section">
+    <div class="wrap">
+      <div class="masonry" id="gallery-masonry"></div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true">✦ &nbsp;·&nbsp; ✦ &nbsp;·&nbsp; ✦</div>
+
+  <!-- INSTAGRAM -->
+  <section>
+    <div class="wrap ig-block">
+      <div>
+        <span class="eyebrow left">Daily Bread</span>
+        <h2>Follow along on <span class="italic-display">Instagram.</span></h2>
+        <p class="lead">Stories from behind the counter, what&rsquo;s coming out of the oven today, and the occasional cat asleep on a flour sack.</p>
+        <p style="margin-top:1.6rem">
+          <a class="button" href="https://instagram.com/erina.bakery" target="_blank" rel="noopener">@erina.bakery &nbsp;↗</a>
+        </p>
+      </div>
+      <div class="ig-frame">
+        <blockquote class="instagram-media"
+                    data-instgrm-permalink="https://www.instagram.com/erina.bakery/"
+                    data-instgrm-version="14"
+                    style="background:transparent;border:0;margin:0;max-width:540px;width:100%;">
+        </blockquote>
+        <script async src="//www.instagram.com/embed.js"></script>
+        <p style="text-align:center;font-size:0.85rem;color:var(--rye);margin-top:0.5rem">
+          <a href="https://instagram.com/erina.bakery" target="_blank" rel="noopener">@erina.bakery &nbsp;↗</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-tag">
+      <span class="footer-eyebrow">A taste of Europe</span>
+      <h3>Baked at dawn,<br>shared all day.</h3>
+      <p>Est. 2021 · Calgary</p>
+    </div>
+    <div>
+      <span class="footer-eyebrow">Visit</span>
+      <p>2835 37 Street SW, Unit 28<br>Calgary, AB T3E 3B3</p>
+      <p>Tue – Sat 8 a.m. – 7 p.m. · Sun 8 a.m. – 5 p.m.</p>
+    </div>
+    <div>
+      <span class="footer-eyebrow">Contact</span>
+      <p><a href="tel:+14036862900">(403) 686-2900</a></p>
+      <p>
+        <a href="https://instagram.com/erina.bakery" rel="noopener" target="_blank">
+          <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.07 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.25.07-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9a3.7 3.7 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.16 0-3.53 0-4.77.07-1.07.05-1.65.23-2.04.38-.51.2-.88.44-1.27.83-.39.39-.63.76-.83 1.27-.15.39-.33.97-.38 2.04C2.64 9.83 2.64 10.2 2.64 12s0 2.17.07 3.41c.05 1.07.23 1.65.38 2.04.2.51.44.88.83 1.27.39.39.76.63 1.27.83.39.15.97.33 2.04.38 1.24.07 1.61.07 4.77.07s3.53 0 4.77-.07c1.07-.05 1.65-.23 2.04-.38.51-.2.88-.44 1.27-.83.39-.39.63-.76.83-1.27.15-.39.33-.97.38-2.04.07-1.24.07-1.61.07-3.41s0-2.17-.07-3.41c-.05-1.07-.23-1.65-.38-2.04a3.05 3.05 0 0 0-.83-1.27 3.05 3.05 0 0 0-1.27-.83c-.39-.15-.97-.33-2.04-.38C15.53 4 15.16 4 12 4zm0 3.06A4.94 4.94 0 1 1 7.06 12 4.94 4.94 0 0 1 12 7.06zm0 8.14A3.2 3.2 0 1 0 8.8 12 3.2 3.2 0 0 0 12 15.2zm6.3-8.4a1.16 1.16 0 1 1-1.16-1.16 1.16 1.16 0 0 1 1.16 1.16z"/></svg>
+          @erina.bakery
+        </a>
+      </p>
+    </div>
+  </div>
+  <div class="colophon">© <span id="y">2026</span> Erina Bakery Ltd. · Made with butter &amp; flour.</div>
+</footer>
+
+<script src="assets/gallery-data.js"></script>
+<script src="js/gallery.js"></script></body>
+<script src="js/nav.js" defer></script>
+</body>
+</html>
