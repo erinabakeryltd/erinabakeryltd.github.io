@@ -1,182 +1,360 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-<meta name="theme-color" content="#F5E6D3" />
-<title>Catering | Erina Bakery</title>
-<meta name="description" content="Order catering trays, baskets, and party platters from Erina Bakery." />
-<link rel="icon" href="assets/images/logo.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="css/style.css" />
-</head>
-<body data-page="catering">
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Erina Bakery home">
-      <img src="assets/images/logo.jpg" alt="Erina Bakery logo" />
-      <span>Erina Bakery <span class="est">est. 2021</span></span>
-    </a>
-    <button
-      class="nav-toggle"
-      type="button"
-      aria-controls="primary-nav"
-      aria-expanded="false"
-      aria-label="Open menu"
-    >
-      <span class="nav-toggle-bars" aria-hidden="true">
-        <span></span><span></span><span></span>
-      </span>
-    </button>
-    <nav class="nav" id="primary-nav" aria-label="Primary">
-      <a href="index.html">Information</a>
-      <a href="catering.html" aria-current="page">Catering</a>
-      <a href="gallery.html">Gallery</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-
-  <!-- HERO -->
-  <section class="hero">
-    <object class="sprig left"  data="assets/wheat.svg" type="image/svg+xml" aria-hidden="true"></object>
-    <object class="sprig right" data="assets/wheat.svg" type="image/svg+xml" aria-hidden="true"></object>
-    <div class="wrap">
-      <span class="eyebrow fade-up">Catering &amp; Orders</span>
-      <h1 class="fade-up d1">Bread for the <span class="italic-display">whole table.</span></h1>
-      <p class="tagline fade-up d2">Trays, baskets, and party platters, baked the morning of your event.</p>
-    </div>
-  </section>
-
-  <div class="divider" aria-hidden="true">✦ &nbsp;·&nbsp; ✦ &nbsp;·&nbsp; ✦</div>
-
-  <!-- CATALOGUE -->
-  <section>
-    <div class="wrap">
-      <span class="eyebrow left">The Catalogue</span>
-      <h2>From the catering kitchen.</h2>
-      <p class="lead" style="max-width:54ch">A short list of what we love to send out by the dozen. Need something that isn&rsquo;t here? Tell us in the order form. We love a project.</p>
-
-      <div class="catalogue" style="margin-top:2.5rem">
-
-        <article class="item">
-          <div class="thumb">
-            <img src="assets/images/catering1.png" alt="Tray of hand-stretched burek cut into squares" loading="lazy" />
-          </div>
-          <div class="body">
-            <h3>Burek Tray</h3>
-            <span class="price">from $&hairsp;{{PRICE}}</span>
-            <p>Hand-stretched phyllo wrapped around your choice of cheese, spinach, or seasoned meat. Cut into squares for sharing.</p>
-          </div>
-        </article>
-
-        <article class="item">
-          <div class="thumb"><div class="placeholder">photo · pita</div></div>
-          <div class="body">
-            <h3>Stuffed Pita</h3>
-            <span class="price">from $&hairsp;{{PRICE}}</span>
-            <p>Soft, wood-oven-baked pita rolled with feta, herbs, and a brush of cultured butter. Sliced into ribbons.</p>
-          </div>
-        </article>
-
-        <article class="item">
-          <div class="thumb"><div class="placeholder">photo · bread basket</div></div>
-          <div class="body">
-            <h3>Loaf Basket</h3>
-            <span class="price">from $&hairsp;{{PRICE}}</span>
-            <p>An assortment of our daily loaves (rye, sourdough, kifle, and a braided sweet bread) arranged in a lined basket.</p>
-          </div>
-        </article>
-
-        <article class="item">
-          <div class="thumb">
-            <img src="assets/images/catering2.png" alt="Assorted pastry platter with chocolate-glazed squares and fruit-topped mini cakes" loading="lazy" />
-          </div>
-          <div class="body">
-            <h3>Pastry Box</h3>
-            <span class="price">from $&hairsp;{{PRICE}}</span>
-            <p>A mixed dozen of morning pastries: krofne, walnut roll, baklava, and seasonal fruit hand-pies.</p>
-          </div>
-        </article>
-
-        <article class="item">
-          <div class="thumb"><div class="placeholder">photo · cake</div></div>
-          <div class="body">
-            <h3>Whole Cakes &amp; Tortes</h3>
-            <span class="price">from $&hairsp;{{PRICE}}</span>
-            <p>Krempita, walnut torte, and plum cake available whole by pre-order with 48 hours notice.</p>
-          </div>
-        </article>
-
-        <article class="item">
-          <div class="thumb"><div class="placeholder">photo · custom</div></div>
-          <div class="body">
-            <h3>Custom Orders</h3>
-            <span class="price">price on request</span>
-            <p>Weddings, corporate breakfasts, baby showers, school events. Tell us the headcount and the vibe and we&rsquo;ll build a menu.</p>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <div class="divider" aria-hidden="true">✦ &nbsp;·&nbsp; ✦ &nbsp;·&nbsp; ✦</div>
-
-  <!-- ORDER FORM -->
-  <section>
-    <div class="wrap">
-      <span class="eyebrow left">Place an Order</span>
-      <h2>Tell us what you need.</h2>
-      <p class="lead" style="max-width:54ch">Fill out the form below and we&rsquo;ll be in touch within one business day to confirm. Most orders need 48 hours notice; larger events, a week.</p>
-
-      <div class="order-form" style="margin-top:2.5rem">
-        <div class="form-frame">
-          <!-- Replace src with the actual Google Form embed URL (e.g. https://docs.google.com/forms/d/e/.../viewform?embedded=true) -->
-          <iframe
-            title="Erina Bakery catering order form"
-            src="{{GOOGLE_FORM_EMBED_URL}}"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">Loading…</iframe>
-        </div>
-        <p class="fallback">
-          Form not loading? <a href="{{GOOGLE_FORM_PUBLIC_URL}}" target="_blank" rel="noopener">Open the order form in a new tab&nbsp;↗</a>
-        </p>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-tag">
-      <span class="footer-eyebrow">A taste of Europe</span>
-      <h3>Baked at dawn,<br>shared all day.</h3>
-      <p>Est. 2021 · Calgary</p>
-    </div>
-    <div>
-      <span class="footer-eyebrow">Visit</span>
-      <p>2835 37 Street SW, Unit 28<br>Calgary, AB T3E 3B3</p>
-      <p>Tue – Sat 8 a.m. – 7 p.m. · Sun 8 a.m. – 5 p.m.</p>
-    </div>
-    <div>
-      <span class="footer-eyebrow">Contact</span>
-      <p><a href="tel:+14036862900">(403) 686-2900</a></p>
-      <p>
-        <a href="https://instagram.com/erina.bakery" rel="noopener" target="_blank">
-          <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.07 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.25.07-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9a3.7 3.7 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.16 0-3.53 0-4.77.07-1.07.05-1.65.23-2.04.38-.51.2-.88.44-1.27.83-.39.39-.63.76-.83 1.27-.15.39-.33.97-.38 2.04C2.64 9.83 2.64 10.2 2.64 12s0 2.17.07 3.41c.05 1.07.23 1.65.38 2.04.2.51.44.88.83 1.27.39.39.76.63 1.27.83.39.15.97.33 2.04.38 1.24.07 1.61.07 4.77.07s3.53 0 4.77-.07c1.07-.05 1.65-.23 2.04-.38.51-.2.88-.44 1.27-.83.39-.39.63-.76.83-1.27.15-.39.33-.97.38-2.04.07-1.24.07-1.61.07-3.41s0-2.17-.07-3.41c-.05-1.07-.23-1.65-.38-2.04a3.05 3.05 0 0 0-.83-1.27 3.05 3.05 0 0 0-1.27-.83c-.39-.15-.97-.33-2.04-.38C15.53 4 15.16 4 12 4zm0 3.06A4.94 4.94 0 1 1 7.06 12 4.94 4.94 0 0 1 12 7.06zm0 8.14A3.2 3.2 0 1 0 8.8 12 3.2 3.2 0 0 0 12 15.2zm6.3-8.4a1.16 1.16 0 1 1-1.16-1.16 1.16 1.16 0 0 1 1.16 1.16z"/></svg>
-          @erina.bakery
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#F5E6D3" />
+    <title>Catering | Erina Bakery</title>
+    <meta
+      name="description"
+      content="Order catering trays, baskets, and party platters from Erina Bakery."
+    />
+    <link rel="icon" href="assets/images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="catering">
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html" aria-label="Erina Bakery home">
+          <img src="assets/images/logo.jpg" alt="Erina Bakery logo" />
+          <span>Erina Bakery <span class="est">est. 2021</span></span>
         </a>
-      </p>
-    </div>
-  </div>
-  <div class="colophon">© <span id="y">2026</span> Erina Bakery Ltd. · Made with butter &amp; flour.</div>
-</footer>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+        <nav class="nav" id="primary-nav" aria-label="Primary">
+          <a href="index.html">Information</a>
+          <a href="catering.html" aria-current="page">Catering</a>
+          <a href="gallery.html">Gallery</a>
+        </nav>
+      </div>
+    </header>
 
-<script src="js/nav.js" defer></script>
-</body>
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <object
+          class="sprig left"
+          data="assets/wheat.svg"
+          type="image/svg+xml"
+          aria-hidden="true"
+        ></object>
+        <object
+          class="sprig right"
+          data="assets/wheat.svg"
+          type="image/svg+xml"
+          aria-hidden="true"
+        ></object>
+        <div class="wrap">
+          <span class="eyebrow fade-up">Catering &amp; Orders</span>
+          <h1 class="fade-up d1">
+            Bread for the <span class="italic-display">whole table.</span>
+          </h1>
+          <p class="tagline fade-up d2">
+            Trays, baskets, and party platters, baked the morning of your event.
+          </p>
+        </div>
+      </section>
+
+      <div class="divider" aria-hidden="true">
+        ✦ &nbsp;·&nbsp; ✦ &nbsp;·&nbsp; ✦
+      </div>
+
+      <!-- CATALOGUE -->
+      <section>
+        <div class="wrap">
+          <span class="eyebrow left">The Catalogue</span>
+          <h2>From the catering kitchen.</h2>
+          <p class="lead" style="max-width: 54ch">
+            A short list of what we love to send out by the dozen. Need
+            something that isn&rsquo;t here? Tell us in the order form. We love
+            a project.
+          </p>
+
+          <div class="catalogue" style="margin-top: 2.5rem">
+            <div
+              class="item flip-card"
+              role="button"
+              tabindex="0"
+              aria-pressed="false"
+            >
+              <div class="flip-inner">
+                <div class="face front">
+                  <div class="thumb">
+                    <img
+                      src="assets/images/catering1.webp"
+                      loading="lazy"
+                      alt="Tray of hand-stretched burek cut into squares"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="body">
+                    <span class="card-title">Burek</span>
+                    <span class="lede"
+                      >Hand-stretched phyllo, baked in a coil and cut into
+                      shareable squares.</span
+                    >
+                    <span class="flip-cue"
+                      >View options <span aria-hidden="true">→</span></span
+                    >
+                  </div>
+                </div>
+                <div class="face back" aria-hidden="true">
+                  <span class="card-title">Burek</span>
+                  <ul class="option-list">
+                    <li>Meat</li>
+                    <li>Cheese</li>
+                    <li>Spinach</li>
+                    <li>Potato</li>
+                  </ul>
+                  <span class="flip-cue back-cue"
+                    >Back to photo <span aria-hidden="true">↺</span></span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="item flip-card"
+              role="button"
+              tabindex="0"
+              aria-pressed="false"
+            >
+              <div class="flip-inner">
+                <div class="face front">
+                  <div class="thumb">
+                    <img
+                      src="assets/images/Cake.webp"
+                      loading="lazy"
+                      alt="Whole cake on a cake stand"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="body">
+                    <span class="card-title">Cakes</span>
+                    <span class="lede"
+                      >Whole cakes and tortes by pre-order, baked the morning of
+                      your event.</span
+                    >
+                    <span class="flip-cue"
+                      >View options <span aria-hidden="true">→</span></span
+                    >
+                  </div>
+                </div>
+                <div class="face back" aria-hidden="true">
+                  <span class="card-title">Cakes</span>
+                  <ul class="option-list">
+                    <li>Esterhazy Cake</li>
+                    <li>Honey Cake</li>
+                    <li>Napoleon Cake</li>
+                    <li>Carrot Cake</li>
+                    <li>Cheesecake</li>
+                  </ul>
+                  <span class="flip-cue back-cue"
+                    >Back to photo <span aria-hidden="true">↺</span></span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="item flip-card"
+              role="button"
+              tabindex="0"
+              aria-pressed="false"
+            >
+              <div class="flip-inner">
+                <div class="face front">
+                  <div class="thumb">
+                    <img
+                      src="assets/images/catering2.webp"
+                      loading="lazy"
+                      alt="Assorted pastry platter with chocolate-glazed squares and fruit-topped mini cakes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div class="body">
+                    <span class="card-title">Pastries</span>
+                    <span class="lede"
+                      >A mixed dozen of morning pastries, arranged on a wooden
+                      board.</span
+                    >
+                    <span class="flip-cue"
+                      >View options <span aria-hidden="true">→</span></span
+                    >
+                  </div>
+                </div>
+                <div class="face back" aria-hidden="true">
+                  <span class="card-title">Pastries</span>
+                  <ul class="option-list">
+                    <li>Krem Pita</li>
+                    <li>Cream Horn</li>
+                    <li>Sampita</li>
+                    <li>Bombica</li>
+                    <li>Baklava</li>
+                  </ul>
+                  <span class="flip-cue back-cue"
+                    >Back to photo <span aria-hidden="true">↺</span></span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider" aria-hidden="true">
+        ✦ &nbsp;·&nbsp; ✦ &nbsp;·&nbsp; ✦
+      </div>
+
+      <!-- ORDER FORM -->
+      <section>
+        <div class="wrap">
+          <span class="eyebrow left">Place an Order</span>
+          <h2>Tell us what you need.</h2>
+          <p class="lead" style="max-width: 54ch">
+            Fill out the form below and we’ll be in touch within one business
+            day to confirm. Most orders need 48 hours notice; larger events, a
+            week.
+          </p>
+
+          <div class="order-form" style="margin-top: 2.5rem">
+            <div class="form-intro">
+              <span class="eyebrow left">Contact Details</span>
+              <h3>Start your catering request.</h3>
+              <p>
+                Share your contact information and we’ll call or email to
+                confirm availability, timing, and any custom details for your
+                order.
+              </p>
+            </div>
+
+            <!--
+          Google Forms setup:
+          1. In your Google Form, add exactly these three Short answer questions:
+             Name, Phone Number, Email.
+          2. Click Send → Link and copy the public form URL for GOOGLE_FORM_PUBLIC_URL below.
+          3. Open the form, inspect each field, and replace the entry.000000000 values
+             with the matching Google Forms entry IDs.
+          4. Replace GOOGLE_FORM_ACTION_URL with your formResponse URL, for example:
+             https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse
+        -->
+            <form
+              class="catering-request-form"
+              action="https://docs.google.com/forms/d/e/1FAIpQLSdcnMLez0mP5DeC5HWQtv8oJrZYTKkfN1mGU_2TSnSihx4xVg/formResponse"
+              method="post"
+              target="hidden-catering-form-submit"
+              onsubmit="
+                setTimeout(function () {
+                  window.location.href = 'submission.html';
+                }, 700)
+              "
+            >
+              <div class="field-grid">
+                <label class="form-field" for="catering-name">
+                  <span>Name</span>
+                  <input
+                    id="catering-name"
+                    name="entry.1218900836"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="Your name"
+                    required
+                  />
+                </label>
+
+                <label class="form-field" for="catering-phone">
+                  <span>Phone Number</span>
+                  <input
+                    id="catering-phone"
+                    name="entry.2067887443"
+                    type="tel"
+                    autocomplete="tel"
+                    placeholder="(403) 555-0123"
+                    required
+                  />
+                </label>
+
+                <label class="form-field" for="catering-email">
+                  <span>Email</span>
+                  <input
+                    id="catering-email"
+                    name="entry.1849357401"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </label>
+              </div>
+
+              <div class="form-actions">
+                <button class="button" type="submit">Submit Request</button>
+              </div>
+            </form>
+
+            <iframe
+              class="hidden-form-target"
+              name="hidden-catering-form-submit"
+              title="Catering form submission"
+              aria-hidden="true"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-tag">
+          <span class="footer-eyebrow">A taste of Europe</span>
+          <h3>Baked at dawn,<br />shared all day.</h3>
+          <p>Est. 2021 · Calgary</p>
+        </div>
+        <div>
+          <span class="footer-eyebrow">Visit</span>
+          <p>2835 37 Street SW, Unit 28<br />Calgary, AB T3E 3B3</p>
+          <p>Tue – Sat 8 a.m. – 7 p.m. · Sun 8 a.m. – 5 p.m.</p>
+        </div>
+        <div>
+          <span class="footer-eyebrow">Contact</span>
+          <p><a href="tel:+14036862900">(403) 686-2900</a></p>
+          <p>
+            <a
+              href="https://instagram.com/erina.bakery"
+              rel="noopener"
+              target="_blank"
+            >
+              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.07 1.25.07 1.65.07 4.85s0 3.6-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.25.07-1.65.07-4.85.07s-3.6 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9a3.7 3.7 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.16 0-3.53 0-4.77.07-1.07.05-1.65.23-2.04.38-.51.2-.88.44-1.27.83-.39.39-.63.76-.83 1.27-.15.39-.33.97-.38 2.04C2.64 9.83 2.64 10.2 2.64 12s0 2.17.07 3.41c.05 1.07.23 1.65.38 2.04.2.51.44.88.83 1.27.39.39.76.63 1.27.83.39.15.97.33 2.04.38 1.24.07 1.61.07 4.77.07s3.53 0 4.77-.07c1.07-.05 1.65-.23 2.04-.38.51-.2.88-.44 1.27-.83.39-.39.63-.76.83-1.27.15-.39.33-.97.38-2.04.07-1.24.07-1.61.07-3.41s0-2.17-.07-3.41c-.05-1.07-.23-1.65-.38-2.04a3.05 3.05 0 0 0-.83-1.27 3.05 3.05 0 0 0-1.27-.83c-.39-.15-.97-.33-2.04-.38C15.53 4 15.16 4 12 4zm0 3.06A4.94 4.94 0 1 1 7.06 12 4.94 4.94 0 0 1 12 7.06zm0 8.14A3.2 3.2 0 1 0 8.8 12 3.2 3.2 0 0 0 12 15.2zm6.3-8.4a1.16 1.16 0 1 1-1.16-1.16 1.16 1.16 0 0 1 1.16 1.16z"
+                />
+              </svg>
+              @erina.bakery
+            </a>
+          </p>
+        </div>
+      </div>
+      <div class="colophon">
+        © <span id="y">2026</span> Erina Bakery Ltd. · Made with butter &amp;
+        flour.
+      </div>
+    </footer>
+
+    <script src="js/nav.js" defer></script>
+    <script src="js/catering.js" defer></script>
+  </body>
 </html>
